@@ -1,0 +1,68 @@
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #0B061A;
+    color: #EAE6FF;
+}
+.div1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    background:  #5B2EA6;
+    border-radius: 40px;
+    padding: 80px;
+    box-shadow:rgba(40, 10, 90, 0.5);
+    width: 100vw;
+}
+p {
+  max-width: 350px;
+  text-align: center;
+  font-weight: 100;
+  line-height: 1.6;
+}
+.texto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    border: 2px solid rgb(56, 7, 93);
+    padding: 20px;
+    width: 700px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.redes {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+.foto {
+    max-width: 150px;
+    border-radius: 12px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    background-color: #220c46;
+    text-align: center;
+    padding: 10px 20px;
+    border-radius: 20%;
+}
+.nome {
+    padding: 20px;
+}
+.insta , .linkedin, .github{
+    max-width: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.insta:hover, .linkedin:hover,.github:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(180, 150, 255, 0.3);
+}
