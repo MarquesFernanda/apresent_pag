@@ -7,23 +7,27 @@ body {
     padding: 0;
     background-color: #0B061A;
     color: #EAE6FF;
+    font-family: 'Poppins', sans-serif;
 }
 .div1 {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 50px;
-    background:  #5B2EA6;
+    background: #5B2EA6;
     border-radius: 40px;
-    padding: 80px;
-    box-shadow:rgba(40, 10, 90, 0.5);
-    width: 100vw;
+    padding: 60px 20px;
+    box-shadow: 0 10px 30px rgba(40, 10, 90, 0.5);
+    max-width: 800px;
+    width: 100%;
+    box-sizing: border-box;
 }
 p {
-  max-width: 350px;
-  text-align: center;
-  font-weight: 100;
-  line-height: 1.6;
+    max-width: 350px;
+    text-align: center;
+    font-weight: 100;
+    line-height: 1.6;
+    margin: 0;
 }
 .texto {
     display: flex;
@@ -33,8 +37,10 @@ p {
     border-radius: 10px;
     border: 2px solid rgb(56, 7, 93);
     padding: 20px;
-    width: 700px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    box-sizing: border-box;
+    max-width: 600px;
 }
 .redes {
     display: flex;
@@ -48,21 +54,34 @@ p {
     border: 2px solid rgba(255, 255, 255, 0.5);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
 }
-
 h2 {
     background-color: #220c46;
     text-align: center;
     padding: 10px 20px;
-    border-radius: 20%;
+    border-radius: 20px;
+    margin: 0;
 }
 .nome {
     padding: 20px;
+    margin: 0;
+    font-size: 2rem;
 }
-.insta , .linkedin, .github{
+.insta, .linkedin, .github {
     max-width: 30px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
-.insta:hover, .linkedin:hover,.github:hover {
+.insta:hover, .linkedin:hover, .github:hover {
     transform: scale(1.05);
     box-shadow: 0 0 25px rgba(180, 150, 255, 0.3);
+}
+@media (max-width: 768px) {
+    .div1 {
+        padding: 30px 15px;
+        gap: 30px;
+    }
+
+    p {
+        max-width: 100%;
+        text-align: center;
+    }
 }
